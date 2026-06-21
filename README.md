@@ -1,56 +1,37 @@
-# Sky Roller 3D
+# Sky Roller 3D Endless Survival
 
-Completed Sky Roller 3D game for the Module 5 built in Unity. In this module, you will create a complete 3D arcade-style game with player movement, camera follow, hazards.
+This Unity project is my Assignment 5 submission for **Transitioning into 3D**.
 
-Completed Sky Roller 3D game for Module 5, built in Unity. In this module, you will create a 3D arcade-style rolling game with player movement, camera follow, hazards, obstacles, and win/lose conditions.
+The game extends the Sky Roller 3D project into an endless survival game. The player controls a rolling ball, moves forward through procedurally generated platforms, avoids hazards, earns survival score, and can restart after losing.
 
-This repository contains the project files and assets used throughout the lectures.
+## Final Scene
 
----
+Please open the final version here:
 
-## Features You Will Build
+`Assets/Scenes/GameScene finish.unity`
 
-- 3D scene setup and level design
-- Physics-based ball movement
-- Camera follow system
-- Hazard and obstacle interaction
+## Features
 
----
+* Endless procedural platform generation
+* New platform sections spawn ahead of the player
+* Old platform sections are removed behind the player
+* Four different platform prefabs
+* Three hazard types:
 
-## Project Setup
-
-1. Clone or download this repository.
-2. Open the project using Unity Hub.
-3. Open the `Scenes` folder.
-4. Run `MainMenu` to start the project.
-
----
+  * Spikes: causes game over
+  * Slow Zone: slows the player
+  * Push Block: affects the player's movement
+* Survival score based on distance traveled
+* Score UI displayed on screen
+* Lose condition when the player falls off the platform
+* Game Over screen
+* Restart button after losing
+* Complete endless survival gameplay loop
 
 ## Controls
 
-| Action | Key |
-|---|---|
-| Steer Left | A / Left Arrow |
-| Steer Right | D / Right Arrow |
+Use the keyboard controls from the original Sky Roller 3D project to move the ball.
 
----
+## Assignment Requirements Covered
 
-## Folder Structure
-
-| Folder | Purpose |
-|---|---|
-| Animations | Unity animations |
-| Materials | Unity materials |
-| Scenes | Unity scenes |
-| Scripts | Gameplay scripts |
-| Sprites | Kenney Sprites |
-
----
-
-## Assets
- 
-This project uses assets from the following Kenney packs.
- 
-Kenney Assets:
-- https://www.kenney.nl/assets/platformer-kit
-- https://www.kenney.nl/assets/ui-pack-pixel-adventure
+This project includes player movement, camera follow, procedural platform generation, hazards, survival score, lose condition, and restart flow.
